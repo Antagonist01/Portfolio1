@@ -4,7 +4,7 @@ import "./index.css";
 import { ThemeProvider } from "next-themes";
 
 createRoot(document.getElementById("root")!).render(
-  <ThemeProvider attribute="class">
+  <ThemeProvider attribute="class" storageKey="portfolio1.theme" enableSystem>
     <App />
   </ThemeProvider>
 );

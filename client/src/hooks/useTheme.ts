@@ -2,8 +2,8 @@ import { useEffect } from 'react';
 import { useTheme as useNextTheme } from 'next-themes';
 
 export function useTheme() {
-  const { theme, setTheme, systemTheme } = useNextTheme();
-  
+  const { theme, setTheme, systemTheme, resolvedTheme } = useNextTheme();
+
   useEffect(() => {
     // If no theme is set, check for system preference
     if (!theme) {
@@ -12,5 +12,5 @@ export function useTheme() {
     }
   }, [theme, setTheme]);
 
-  return { theme, setTheme, systemTheme };
+  return { theme: resolvedTheme || theme, setTheme, systemTheme };
 }

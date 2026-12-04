@@ -1,4 +1,5 @@
 import { useCallback } from "react";
+import { useReducedMotion } from "framer-motion";
 import Particles from "react-particles";
 import type { Container, Engine } from "tsparticles-engine";
 import { loadSlim } from "tsparticles-slim";
@@ -16,6 +17,8 @@ export default function ParticleBackground({ className }: ParticleBackgroundProp
     // Optional: You can use this callback to perform actions once particles are loaded
   }, []);
 
+  const reduced = useReducedMotion();
+  if (reduced) return null;
   return (
     <Particles
       id="tsparticles"

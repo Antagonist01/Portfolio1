@@ -65,9 +65,9 @@ export default function Home() {
   },
   {
     "title": "Digital Drift",
-    "description": "A publishing app with Google and email sign-in, persistent sessions and author-owned posts. An Express application with PostgreSQL-backed identity and ownership checks.",
-    "imageSrc": "/Portfolio1/previews/drift.webp",
-    "imageAlt": "Digital Drift public interface",
+    "description": "A publishing app with Google and email sign-in, persistent sessions and author-owned posts. An Express application with PostgreSQL-backed identity and ownership checks. The preview shows the redesigned sign-in page.",
+    "imageSrc": "/Portfolio1/previews/drift-sign-in.webp",
+    "imageAlt": "Digital Drift redesigned sign-in page with a pink and blue editorial panel",
     "technologies": [
       "Node.js",
       "Express",

@@ -9,3 +9,6 @@ Run `npm ci`, `npm test`, `npm run check`, then `npm run build:site`. The `dist/
 Replaced template identity, employers, certificates, scores and placeholder projects with supplied résumé details and real project screenshots. Fixed public base-path routing, résumé/contact links and reduced-motion behavior. By **Codex (GPT-6; reasoning: not exposed)**.
 
 Verified: contact helper test, TypeScript, static build, desktop and 320px browser checks covering rendering, required fields, mobile navigation, theme changes and no horizontal overflow. No email was sent.
+
+
+Updated the Digital Drift project card with the redesigned sign-in screenshot. By Codex (GPT-6.2 Sol; reasoning: not exposed).

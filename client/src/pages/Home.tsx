@@ -78,19 +78,6 @@ export default function Home() {
     "githubLink": "https://github.com/Antagonist01/DigitalDrift_V1.000.0"
   },
   {
-    "title": "CO₂e Entry Interface",
-    "description": "A web-interface prototype for Scope 1, 2 and 3 emissions inputs. An earlier HTML and CSS exploration of data-entry forms, not an account-backed emissions reporting service.",
-    "imageSrc": "/Portfolio1/previews/co2-interface.webp",
-    "imageAlt": "CO₂e Entry Interface public interface",
-    "technologies": [
-      "HTML",
-      "CSS",
-      "JavaScript"
-    ],
-    "demoLink": "https://antagonist01.github.io/Prototype-CO2e-Tracker/scope1.html",
-    "githubLink": "https://github.com/Antagonist01/Prototype-CO2e-Tracker"
-  },
-  {
     "title": "Drum Kit",
     "description": "A small JavaScript experiment with playable drum sounds. A browser interaction exercise using illustrated keys and audio playback.",
     "imageSrc": "/Portfolio1/previews/drum-kit.webp",
